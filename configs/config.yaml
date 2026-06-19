@@ -1,0 +1,21 @@
+embedding:
+  model: "sentence-transformers/all-MiniLM-L6-v2"
+  chunk_size: 512
+  chunk_overlap: 64
+
+retrieval:
+  top_k: 5
+  search_type: "similarity"
+
+generation:
+  model: "gpt-4o-mini"
+  temperature: 0.0
+  max_tokens: 512
+
+evaluation:
+  faithfulness_threshold: 0.8
+  retrieval_precision_k: 5
+
+agent:
+  max_steps: 4
+  decompose_threshold: 2   # decompose if question has >= 2 sub-questions
